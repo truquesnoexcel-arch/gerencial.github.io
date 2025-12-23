@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FJ UTILITYS | Dashboards</title>
+  <meta name="description" content="Acesso rápido aos dashboards do Power BI da FJ UTILITYS." />
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --text:#111827;
+      --muted:#6b7280;
+      --primary:#2563eb;
+      --primary-hover:#1d4ed8;
+      --border:#e5e7eb;
+    }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+    header{
+      background:#111827;
+      color:#fff;
+      padding:28px 16px;
+    }
+    .wrap{
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .title{
+      margin:0;
+      font-size:22px;
+      letter-spacing:.2px;
+    }
+    .subtitle{
+      margin:8px 0 0;
+      opacity:.9;
+      font-size:14px;
+    }
+    main{
+      padding: 18px 0 28px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+      margin-top:14px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:16px;
+      box-shadow: 0 4px 14px rgba(0,0,0,.05);
+    }
+    .card h2{
+      margin:0 0 6px;
+      font-size:18px;
+    }
+    .card p{
+      margin:0 0 12px;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.35;
+    }
+    .actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    a.btn{
+      display:inline-block;
+      padding:10px 12px;
+      border-radius:10px;
+      background:var(--primary);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+    }
+    a.btn:hover{ background:var(--primary-hover); }
+    a.link{
+      color:var(--primary);
+      text-decoration:none;
+      font-size:13px;
+    }
+    a.link:hover{ text-decoration:underline; }
+    footer{
+      padding:18px 0 26px;
+      color:var(--muted);
+      font-size:12px;
+    }
+    .pill{
+      display:inline-block;
+      padding:4px 10px;
+      border-radius:999px;
+      background:rgba(37,99,235,.10);
+      color:var(--primary);
+      font-size:12px;
+      font-weight:700;
+      margin-top:10px;
+    }
+    @media (min-width: 760px){
+      .grid{
+        grid-template-columns: 1fr 1fr;
+      }
+      .card:nth-child(3){
+        grid-column: span 2;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <h1 class="title">FJ UTILITYS — Central de Dashboards</h1>
+      <p class="subtitle">Escolha abaixo a loja/visão que deseja abrir no Power BI.</p>
+      <div class="pill" id="updated"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+
+        <section class="card">
+          <h2>Fabi Utilidades</h2>
+          <p>Dashboard da loja Fabi Utilidades.</p>
+          <div class="actions">
+            <a class="btn" href="https://app.powerbi.com/view?r=eyJrIjoiZTk5YjFlNGYtMDJmMy00MTMyLWE0ZmUtMjNiYzkwYWQxZDQzIiwidCI6IjUzNDdiZjViLTNkZGYtNDBjYi04YzA4LTg2ODQwYTlmY2NmNiJ9"
+               target="_blank" rel="noopener noreferrer">Abrir dashboard</a>
+            <a class="link" href="https://app.powerbi.com/view?r=eyJrIjoiZTk5YjFlNGYtMDJmMy00MTMyLWE0ZmUtMjNiYzkwYWQxZDQzIiwidCI6IjUzNDdiZjViLTNkZGYtNDBjYi04YzA4LTg2ODQwYTlmY2NmNiJ9"
+               target="_blank" rel="noopener noreferrer">ver link</a>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Mimos Geek</h2>
+          <p>Dashboard da loja Mimos Geek.</p>
+          <div class="actions">
+            <a class="btn" href="https://app.powerbi.com/view?r=eyJrIjoiNWIyZDJkYWUtZjQ1Ny00ZWE3LTkyZDUtY2Q1Y2ZjYTkzNDU4IiwidCI6IjUzNDdiZjViLTNkZGYtNDBjYi04YzA4LTg2ODQwYTlmY2NmNiJ9"
+               target="_blank" rel="noopener noreferrer">Abrir dashboard</a>
+            <a class="link" href="https://app.powerbi.com/view?r=eyJrIjoiNWIyZDJkYWUtZjQ1Ny00ZWE3LTkyZDUtY2Q1Y2ZjYTkzNDU4IiwidCI6IjUzNDdiZjViLTNkZGYtNDBjYi04YzA4LTg2ODQwYTlmY2NmNiJ9"
+               target="_blank" rel="noopener noreferrer">ver link</a>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>FJ UTILITYS (Empresa)</h2>
+          <p>Dashboard consolidado/visão geral da empresa.</p>
+          <div class="actions">
+            <a class="btn" href="https://app.powerbi.com/view?r=eyJrIjoiY2I1OWFkOGItOTUxOS00ODA5LWFmODYtNWUyMWY0OTk3YjI1IiwidCI6IjUzNDdiZjViLTNkZGYtNDBjYi04YzA4LTg2ODQwYTlmY2NmNiJ9"
+               target="_blank" rel="noopener noreferrer">Abrir dashboard</a>
+            <a class="link" href="https://app.powerbi.com/view?r=eyJrIjoiY2I1OWFkOGItOTUxOS00ODA5LWFmODYtNWUyMWY0OTk3YjI1IiwidCI6IjUzNDdiZjViLTNkZGYtNDBjYi04YzA4LTg2ODQwYTlmY2NmNiJ9"
+               target="_blank" rel="noopener noreferrer">ver link</a>
+          </div>
+        </section>
+
+      </div>
+
+      <footer>
+        Se algum link pedir login, é o comportamento normal do Power BI (dependendo da configuração de compartilhamento).
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    const d = new Date();
+    const text = "Atualizado em " + d.toLocaleDateString("pt-BR");
+    document.getElementById("updated").textContent = text;
+  </script>
+</body>
+</html>
